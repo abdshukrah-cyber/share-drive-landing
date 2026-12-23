@@ -65,18 +65,10 @@ export const metadata: Metadata = {
     : undefined,
   icons: {
     icon: [
-      {
-        url: "/icon-light-32x32.png",
-        media: "(prefers-color-scheme: light)",
-      },
-      {
-        url: "/icon-dark-32x32.png",
-        media: "(prefers-color-scheme: dark)",
-      },
-      {
-        url: "/icon.svg",
-        type: "image/svg+xml",
-      },
+      { url: "/favicon.ico", sizes: "16x16 32x32 48x48" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/icon-96x96.png", sizes: "96x96", type: "image/png" },
+      { url: "/icon-192x192.png", sizes: "192x192", type: "image/png" },
     ],
     apple: "/apple-icon.png",
   },
@@ -97,7 +89,7 @@ const orgJsonLd = {
       "@id": `${SITE_URL}/#organization`,
       name: SITE_NAME,
       url: SITE_URL,
-      logo: `${SITE_URL}/apple-icon.png`,
+      logo: `${SITE_URL}/icon-512x512.png`,
       email: "admin@sharedrive.ng",
       areaServed: { "@type": "City", name: "Lagos" },
       sameAs: [
