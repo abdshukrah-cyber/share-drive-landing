@@ -10,6 +10,8 @@ const routes: {
 }[] = [
   { path: "", priority: 1, changeFrequency: "weekly", lastModified: "2026-10-21" },
   { path: "/how-it-works", priority: 0.9, changeFrequency: "monthly", lastModified: "2026-10-21" },
+  { path: "/business", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-23" },
+  { path: "/business/join", priority: 0.4, changeFrequency: "yearly", lastModified: "2026-12-23" },
   { path: "/faq", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-10-21" },
   { path: "/about", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-10-21" },
   { path: "/contact", priority: 0.7, changeFrequency: "yearly", lastModified: "2026-10-21" },

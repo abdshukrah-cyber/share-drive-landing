@@ -7,6 +7,7 @@ const footerLinks = {
   company: [
     { href: "/about", label: "About Us" },
     { href: "/how-it-works", label: "How It Works" },
+    { href: "/business", label: "For Business" },
     { href: "/faq", label: "FAQ" },
     { href: "/investors", label: "Investors" },
     { href: "/support", label: "Support" },
