@@ -12,6 +12,10 @@
             "comment": "ShareDrive payment callback"
           },
           {
+            "/": "/invite*",
+            "comment": "ShareDrive referral invite links"
+          },
+          {
             "/": "/business/join*",
             "comment": "ShareDrive for Business staff invite"
           }
